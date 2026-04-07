@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* DeloitteKart Primary Color Theme Override */
+:root {
+  --mdc-theme-primary: #86BC25;
+  --mdc-theme-primary-container: #e8f5e8;
+  --mdc-theme-on-primary: #ffffff;
+  --mdc-theme-on-primary-container: #1b5e20;
+  --mdc-protected-button-label-text-color: #86BC25;
+}
+
+/* Material 3 Color System Override */
+:root {
+  --md-sys-color-primary: #86BC25;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #e8f5e8;
+  --md-sys-color-on-primary-container: #1b5e20;
+}
